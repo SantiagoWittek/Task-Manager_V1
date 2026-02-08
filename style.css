@@ -1,0 +1,108 @@
+/* Estils generals */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* Estils per al formulari */
+.formulari {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#novaTasca {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+#novaTasca:focus {
+    border-color: #66afe9;
+}
+
+.generic_button {
+    padding: 10px 20px;
+    
+    font-size: 16px;
+    background-color: #28a745;
+    color: #fff;
+    border: 2px solid #28a745;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.generic_button:hover {
+    background-color: #218838;
+}
+#exportarBtn, #importarBtn {
+    margin-bottom:15px;
+    border-radius: 4px;
+}
+
+/* Estils per a la llista de tasques */
+#llistaTasques {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#llistaTasques li {
+    background-color: #fff;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    border-left: 5px solid #28a745;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, border-left-color 0.3s;
+}
+
+#llistaTasques li:hover {
+    background-color: #f9f9f9;
+}
+
+#llistaTasques li.completada {
+    text-decoration: line-through;
+    color: #6c757d;
+    background-color: #e9ecef;
+    border-left-color: #6c757d;
+}
+
+.tasca-text {
+    flex: 1;
+}
+
+.eliminarBtn {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    margin-left: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.eliminarBtn:hover {
+    background-color: #c82333;
+}

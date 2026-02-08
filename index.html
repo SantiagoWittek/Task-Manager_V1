@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  
+  <body>
+    <h1>Task Manager</h1>
+    
+    <!-- Contenidor principal -->
+    <div class="container">
+      <!-- Formulari d'afegir tasques -->
+      <div class="formulari">
+        <input type="text" id="novaTasca" placeholder="Afegeix una nova tasca">
+        <button id="afegirBtn" class="generic_button">Afegir</button>
+      </div>
+      
+      <!-- Botons d'exportació i importació -->
+      <div>
+        <button class="generic_button" id="exportarBtn">Exportar a XML</button><br>
+        <button class="generic_button" id="importarBtn">Importar XML</button>&nbsp;&nbsp;   
+        <input type="file" id="importarInput" accept=".xml">
+      </div>
+
+      <!-- Llista de tasques -->
+      <ul id="llistaTasques"></ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+
+</html>
